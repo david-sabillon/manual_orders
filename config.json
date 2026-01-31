@@ -1,0 +1,7 @@
+{
+  "api_key": "uAHa9gd2RtAvYt4hGo",
+  "api_secret": "ETUhiDi98VgPnD3k07U3UI4gAjdnRrPNc8T1",
+  "url_order": "https://api-demo.bybit.com/v5/order/create",
+  "url_position": "https://api-demo.bybit.com/v5/position/list",
+  "url_trading_stop": "https://api-demo.bybit.com/v5/position/trading-stop"
+}
